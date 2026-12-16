@@ -1,0 +1,3 @@
+book_id,title,author,category,availability
+B001,Python Basics,John Smith,Programming,True
+B002,Database Systems,Mary Jones,Technology,True
